@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dreams We've Had</title>
+  <link rel="canonical" href="https://shop.dreamswevehad.com/">
+  <meta http-equiv="refresh" content="0; url=https://shop.dreamswevehad.com/">
+  <script>
+    window.location.replace('https://shop.dreamswevehad.com/');
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -30,21 +35,11 @@
       color: var(--text);
       font-family: 'Open Sans', sans-serif;
       display: flex;
-      flex-wrap: wrap;
       align-items: flex-start;
-      align-content: flex-start;
-      justify-content: space-between;
-      gap: 1.75rem;
+      justify-content: flex-start;
       min-height: 100vh;
-      padding: 64px 48px 48px 48px;
+      padding: 64px 24px 24px 48px;
       position: relative;
-    }
-
-    @media (max-width: 899px) {
-      body {
-        gap: 0.9rem;
-        padding: 28px 24px 28px 24px;
-      }
     }
 
     .page-bg {
@@ -65,146 +60,32 @@
 
     main {
       text-align: left;
-      opacity: 0;
-      animation: fadeIn 1.4s ease-out forwards;
     }
 
-    .home-visual-wrap {
-      display: contents;
+    h1 {
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 300;
+      font-size: clamp(1.1rem, 3vw, 1.6rem);
+      letter-spacing: 0.16em;
+      margin: 0 0 0.8rem 0;
+      line-height: 1.15;
     }
 
-    .home-visual {
-      display: block;
-      max-width: min(90vw, 780px);
-      width: 100%;
-      height: auto;
-      opacity: 0;
-      animation: fadeIn 1.4s ease-out forwards;
-      animation-delay: 0.2s;
-    }
-
-    @media (min-width: 900px) {
-      .home-visual {
-        position: absolute;
-        top: 64px;
-        left: 384px;
-        max-width: min(58vw, 1100px);
-      }
-    }
-
-    .home-divider-h {
-      display: block;
-      width: min(80vw, 700px);
-      height: 1px;
-      background: var(--dim);
-      opacity: 0;
-      border: none;
-      margin: 0;
-      animation: fadeIn 1.4s ease-out forwards;
-      animation-delay: 0.1s;
-    }
-
-    .home-divider-v {
-      display: none;
-    }
-
-    @media (min-width: 900px) {
-      .home-divider-h {
-        display: none;
-      }
-
-      .home-divider-v {
-        display: block;
-        position: absolute;
-        top: 64px;
-        left: 336px;
-        width: 1px;
-        background: var(--dim);
-        opacity: 0;
-        animation: fadeIn 1.4s ease-out forwards;
-        animation-delay: 0.1s;
-      }
-    }
-
-    .home-title {
-      display: block;
-      width: clamp(150px, 20vw, 240px);
-      height: auto;
-      margin: 0 0 48px 0;
-      opacity: 0;
-      animation: fadeIn 1.4s ease-out forwards;
-    }
-
-    @media (max-width: 899px) {
-      .home-title {
-        width: clamp(130px, 42vw, 190px);
-        margin: 0 0 18px 0;
-      }
-    }
-
-    nav {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.5rem;
-    }
-
-    @media (min-width: 900px) {
-      nav {
-        position: absolute;
-        /* left and top are set via JS, in viewport coordinates, so they
-           stay correct regardless of which ancestor ends up being nav's
-           positioning context (the fadeIn animation's transform makes
-           <main> that context, not <body>). */
-      }
-    }
-
-    @media (max-width: 899px) {
-      nav {
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: baseline;
-        column-gap: 1.1rem;
-        row-gap: 0.3rem;
-      }
-
-      nav a {
-        font-size: 1.05rem;
-      }
-    }
-
-    nav a {
+    a {
       color: var(--dim);
       text-decoration: none;
       font-weight: 300;
-      font-size: clamp(1.3rem, 3.5vw, 2rem);
       letter-spacing: 0.16em;
-      transition: color 0.25s ease;
+      border-bottom: 1px solid transparent;
     }
 
-    nav a:focus-visible {
-      color: #C9C4BE;
+    a:focus-visible {
+      border-bottom-color: var(--dim);
     }
 
     @media (hover: hover) {
-      nav a:hover {
-        color: #C9C4BE;
-      }
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      main,
-      .home-title,
-      .home-visual,
-      .home-divider-h,
-      .home-divider-v {
-        animation: none;
-        opacity: 1;
+      a:hover {
+        border-bottom-color: var(--dim);
       }
     }
   </style>
@@ -212,62 +93,8 @@
 <body>
   <div class="page-bg"></div>
   <main>
-    <img class="home-title" id="home-title" src="images/home-title.png" alt="Dreams We've Had">
-    <nav>
-      <a href="shop/">Shop</a>
-      <a href="lyrics/">Lyrics</a>
-      <a href="contact/">Contact</a>
-    </nav>
+    <h1>Taking you to the shop&hellip;</h1>
+    <a href="https://shop.dreamswevehad.com/">Click here if you are not redirected</a>
   </main>
-  <hr class="home-divider-h">
-  <div class="home-visual-wrap">
-    <div class="home-divider-v" id="home-divider-v"></div>
-    <img class="home-visual" id="home-visual" src="images/home-visual.png" alt="何よりもまず、神の国と神の義を求めなさい。そうすれば、これらのものはみな加えて与えられる。">
-  </div>
-  <script>
-    (function () {
-      var img = document.getElementById('home-visual');
-      var line = document.getElementById('home-divider-v');
-      var nav = document.querySelector('nav');
-      var title = document.getElementById('home-title');
-
-      function syncLineHeight() {
-        line.style.height = img.offsetHeight + 'px';
-      }
-
-      function syncNavPosition() {
-        // Work entirely in viewport coordinates, then convert into
-        // whatever element nav's "position: absolute" is actually
-        // anchored to (its offsetParent) — this stays correct even if
-        // that ends up being <main> rather than <body>.
-        var parent = nav.offsetParent || document.body;
-        var parentRect = parent.getBoundingClientRect();
-        var titleRect = title.getBoundingClientRect();
-        var imgRect = img.getBoundingClientRect();
-
-        var targetLeft = titleRect.left - parentRect.left;
-        var targetTop = imgRect.bottom - parentRect.top - nav.offsetHeight;
-
-        nav.style.left = targetLeft + 'px';
-        nav.style.top = targetTop + 'px';
-      }
-
-      function syncAll() {
-        syncLineHeight();
-        syncNavPosition();
-      }
-
-      if (img.complete) {
-        syncAll();
-      } else {
-        img.addEventListener('load', syncAll);
-      }
-      window.addEventListener('resize', syncAll);
-      // The fadeIn entrance animation shifts things slightly for its
-      // first ~1.4s; re-sync once it settles so the final position is
-      // pixel-accurate rather than based on a mid-animation offset.
-      window.setTimeout(syncAll, 1500);
-    })();
-  </script>
 </body>
 </html>
