@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Links — Dreams We've Had</title>
+  <meta name="description" content="Music, shop and socials from Dreams We've Had.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #131113;
+      --text: #EDE7DE;
+      --dim: #8A8480;
+      --line: rgba(237, 231, 222, 0.28);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Open Sans', sans-serif;
+      min-height: 100vh;
+      padding: 40px 24px 48px;
+    }
+
+    .page-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: url('../images/everything-and-you-bg.jpg') center / cover no-repeat;
+    }
+    .page-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(19, 17, 19, 0.68);
+    }
+
+    main {
+      max-width: 420px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      opacity: 0;
+      animation: fadeIn 1.2s ease-out forwards;
+    }
+
+    .title { display: block; width: min(78vw, 340px); height: auto; }
+
+    .group { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+
+    .group h2 {
+      margin: 0 0 2px;
+      font-size: 0.7rem;
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--dim);
+      text-align: center;
+    }
+
+    .link {
+      display: block;
+      width: 100%;
+      padding: 14px 18px;
+      text-align: center;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 300;
+      font-size: 0.95rem;
+      letter-spacing: 0.16em;
+      border: 1px solid var(--line);
+      background: rgba(19, 17, 19, 0.35);
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .link:focus-visible { outline: 1px solid var(--text); outline-offset: 3px; }
+    @media (hover: hover) {
+      .link:hover { background: rgba(237, 231, 222, 0.1); border-color: var(--text); }
+    }
+
+    @keyframes fadeIn { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { main { animation: none; opacity: 1; } }
+  </style>
+</head>
+<body>
+  <div class="page-bg"></div>
+  <main>
+    <img class="title" src="../images/title-poster.png" alt="Dreams We've Had">
+
+    <nav class="group" aria-label="Links">
+      <a class="link" href="https://shop.dreamswevehad.com/">Shop</a>
+      <a class="link" href="https://open.spotify.com/artist/5LkgVE79AHNZN7kMukfJFv">Spotify</a>
+      <a class="link" href="https://music.apple.com/us/artist/dreams-weve-had/1144643201">Apple Music</a>
+      <a class="link" href="https://www.youtube.com/@dreamswevehadofficial">YouTube</a>
+    </nav>
+  </main>
+</body>
+</html>
